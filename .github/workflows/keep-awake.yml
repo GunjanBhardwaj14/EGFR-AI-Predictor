@@ -1,0 +1,17 @@
+name: Keep Streamlit Apps Awake
+
+on:
+  schedule:
+    - cron: '0 */8 * * *' # Runs every 8 hours
+  workflow_dispatch:       # Lets you trigger it manually anytime
+
+jobs:
+  keep-awake:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Wake Streamlit apps
+        uses: gpenessot/streamlit-keep-alive@v1
+        with:
+          app-urls: |
+            https://gunjanbhardwaj14-egfr-ai-predictor-app-2iqcps.streamlit.app/
+            https://gunjanbhardwaj14-egfr-ai-predictor-app-2iqcps.streamlit.app/

@@ -13,5 +13,5 @@ jobs:
         uses: gpenessot/streamlit-keep-alive@v1
         with:
           app-urls: |
-            https://gunjanbhardwaj14-egfr-ai-predictor-app-2iqcps.streamlit.app/
+            https://pv-regulatory-audit-assistant-nc43zutxuhblt8jv3xmtm6.streamlit.app/
             https://gunjanbhardwaj14-egfr-ai-predictor-app-2iqcps.streamlit.app/

@@ -10,7 +10,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Wake Streamlit apps
-        uses: gpenessot/streamlit-keep-alive@v1
+        uses: gpenessot/streamlit-keep-alive@main
         with:
           app-urls: |
             https://pv-regulatory-audit-assistant-nc43zutxuhblt8jv3xmtm6.streamlit.app/
